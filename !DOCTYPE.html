@@ -1,0 +1,2132 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Valeria & Gael ❤️</title>
+
+<style>
+
+/* =====================================================
+   GENERAL
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:
+    Georgia,
+    'Times New Roman',
+    serif;
+
+    background:
+    linear-gradient(
+        135deg,
+        #fff1f6,
+        #ffe7ef,
+        #fff9fb
+    );
+
+    color:#633047;
+
+    min-height:100vh;
+
+}
+
+
+/* =====================================================
+   ENCABEZADO
+===================================================== */
+
+header{
+
+    text-align:center;
+
+    padding:
+    70px 20px 45px;
+
+}
+
+.corazon{
+
+    font-size:55px;
+
+    animation:
+    latido 1.5s infinite;
+
+}
+
+@keyframes latido{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.15);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+header h1{
+
+    font-size:
+    clamp(42px,7vw,70px);
+
+    color:#b52f59;
+
+    margin-top:15px;
+
+}
+
+header p{
+
+    font-family:
+    Arial,
+    sans-serif;
+
+    font-size:18px;
+
+    color:#95546b;
+
+    margin-top:12px;
+
+}
+
+
+/* =====================================================
+   CONTADOR
+===================================================== */
+
+.contador{
+
+    width:90%;
+
+    max-width:950px;
+
+    margin:
+    0 auto 60px;
+
+    padding:30px;
+
+    text-align:center;
+
+    background:
+    rgba(255,255,255,.82);
+
+    border-radius:28px;
+
+    box-shadow:
+    0 12px 35px
+    rgba(120,40,70,.13);
+
+}
+
+.contador h2{
+
+    color:#b42d58;
+
+    margin-bottom:12px;
+
+}
+
+#contador{
+
+    font-family:Arial,sans-serif;
+
+    color:#81344e;
+
+    font-size:
+    clamp(18px,3vw,25px);
+
+    font-weight:bold;
+
+    line-height:1.6;
+
+}
+
+
+/* =====================================================
+   FECHAS ESPECIALES
+===================================================== */
+
+.fechas{
+
+    width:90%;
+
+    max-width:1400px;
+
+    margin:
+    0 auto 80px;
+
+}
+
+.titulo-seccion{
+
+    text-align:center;
+
+    color:#b52f59;
+
+    font-size:
+    clamp(32px,5vw,45px);
+
+    margin-bottom:45px;
+
+}
+
+.subtitulo{
+
+    text-align:center;
+
+    color:#96546a;
+
+    font-family:Arial,sans-serif;
+
+    margin-top:-28px;
+
+    margin-bottom:45px;
+
+}
+
+
+/* =====================================================
+   GRID DE TARJETAS
+===================================================== */
+
+.grid-fechas{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(250px,1fr)
+    );
+
+    gap:32px;
+
+}
+
+
+/* =====================================================
+   TARJETA
+===================================================== */
+
+.tarjeta-fecha{
+
+    position:relative;
+
+    background:
+    rgba(255,255,255,.9);
+
+    border-radius:28px;
+
+    padding:
+    42px 30px;
+
+    text-align:center;
+
+    min-height:420px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    box-shadow:
+    0 15px 35px
+    rgba(120,40,70,.13);
+
+    overflow:hidden;
+
+    transition:
+    transform .3s,
+    box-shadow .3s;
+
+}
+
+
+/* Línea superior */
+
+.tarjeta-fecha::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:6px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #e73570,
+        #f18aae
+    );
+
+}
+
+.tarjeta-fecha:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 45px
+    rgba(120,40,70,.2);
+
+}
+
+
+/* =====================================================
+   ICONO
+===================================================== */
+
+.icono-fecha{
+
+    font-size:55px;
+
+    margin-bottom:22px;
+
+}
+
+
+/* =====================================================
+   FECHA
+===================================================== */
+
+.numero-fecha{
+
+    font-family:
+    Arial,
+    sans-serif;
+
+    font-weight:bold;
+
+    font-size:21px;
+
+    color:#b12e59;
+
+    margin-bottom:10px;
+
+    letter-spacing:.3px;
+
+}
+
+
+/* =====================================================
+   TITULO TARJETA
+===================================================== */
+
+.tarjeta-fecha h3{
+
+    font-size:31px;
+
+    line-height:1.1;
+
+    color:#633047;
+
+    margin-bottom:20px;
+
+}
+
+
+/* =====================================================
+   TEXTO
+===================================================== */
+
+.tarjeta-fecha p{
+
+    font-family:
+    Arial,
+    sans-serif;
+
+    color:#986176;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+}
+
+
+/* =====================================================
+   SEPARADOR
+===================================================== */
+
+.separador{
+
+    width:90%;
+
+    max-width:900px;
+
+    height:1px;
+
+    margin:
+    80px auto;
+
+    background:
+    linear-gradient(
+        90deg,
+        transparent,
+        #e7a4b8,
+        transparent
+    );
+
+}
+
+
+/* =====================================================
+   AGREGAR RECUERDO
+===================================================== */
+
+.crear{
+
+    width:90%;
+
+    max-width:850px;
+
+    margin:
+    0 auto 80px;
+
+    padding:35px;
+
+    background:
+    rgba(255,255,255,.95);
+
+    border-radius:30px;
+
+    box-shadow:
+    0 15px 40px
+    rgba(120,40,70,.13);
+
+}
+
+.crear h2{
+
+    text-align:center;
+
+    color:#b52f59;
+
+    font-size:32px;
+
+    margin-bottom:10px;
+
+}
+
+.crear-intro{
+
+    text-align:center;
+
+    font-family:Arial,sans-serif;
+
+    color:#986176;
+
+    margin-bottom:30px;
+
+    line-height:1.6;
+
+}
+
+
+/* =====================================================
+   CAMPOS
+===================================================== */
+
+.campo{
+
+    margin-bottom:20px;
+
+}
+
+.campo label{
+
+    display:block;
+
+    font-family:Arial,sans-serif;
+
+    font-weight:bold;
+
+    color:#81344e;
+
+    margin-bottom:8px;
+
+}
+
+.campo input,
+.campo textarea,
+.campo select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:
+    1px solid #e1a4b8;
+
+    border-radius:14px;
+
+    background:#fff;
+
+    color:#633047;
+
+    font-family:Arial,sans-serif;
+
+    font-size:16px;
+
+    outline:none;
+
+}
+
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus{
+
+    border-color:#c43d67;
+
+    box-shadow:
+    0 0 0 3px
+    rgba(196,61,103,.1);
+
+}
+
+.campo textarea{
+
+    min-height:120px;
+
+    resize:vertical;
+
+}
+
+
+/* =====================================================
+   FOTO
+===================================================== */
+
+.subir-foto{
+
+    border:
+    2px dashed #d7839e;
+
+    border-radius:22px;
+
+    padding:30px;
+
+    text-align:center;
+
+    background:#fff8fb;
+
+    margin-bottom:25px;
+
+}
+
+.subir-foto .icono{
+
+    font-size:50px;
+
+    margin-bottom:10px;
+
+}
+
+.subir-foto p{
+
+    font-family:Arial,sans-serif;
+
+    color:#986176;
+
+    margin-bottom:18px;
+
+}
+
+.boton{
+
+    display:inline-block;
+
+    border:none;
+
+    background:#c43d67;
+
+    color:white;
+
+    padding:
+    14px 25px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-family:Arial,sans-serif;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.boton:hover{
+
+    background:#a92d53;
+
+    transform:translateY(-2px);
+
+}
+
+input[type="file"]{
+
+    display:none;
+
+}
+
+
+/* PREVIEW */
+
+#preview{
+
+    display:none;
+
+    width:100%;
+
+    max-height:400px;
+
+    object-fit:contain;
+
+    margin-top:20px;
+
+    border-radius:18px;
+
+}
+
+
+/* =====================================================
+   GALERÍA
+===================================================== */
+
+.galeria{
+
+    width:90%;
+
+    max-width:1250px;
+
+    margin:
+    0 auto 90px;
+
+}
+
+.galeria h2{
+
+    text-align:center;
+
+    color:#b52f59;
+
+    font-size:
+    clamp(32px,5vw,45px);
+
+    margin-bottom:15px;
+
+}
+
+.galeria-subtitulo{
+
+    text-align:center;
+
+    font-family:Arial,sans-serif;
+
+    color:#986176;
+
+    margin-bottom:40px;
+
+}
+
+
+/* GRID */
+
+#galeria{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(
+        auto-fit,
+        minmax(280px,1fr)
+    );
+
+    gap:28px;
+
+}
+
+
+/* =====================================================
+   RECUERDO
+===================================================== */
+
+.recuerdo{
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 12px 30px
+    rgba(100,30,60,.13);
+
+    transition:.3s;
+
+}
+
+.recuerdo:hover{
+
+    transform:
+    translateY(-6px);
+
+    box-shadow:
+    0 18px 40px
+    rgba(100,30,60,.19);
+
+}
+
+.recuerdo img{
+
+    width:100%;
+
+    height:280px;
+
+    object-fit:cover;
+
+    cursor:pointer;
+
+}
+
+.recuerdo-info{
+
+    padding:22px;
+
+}
+
+.recuerdo-tipo{
+
+    font-family:Arial,sans-serif;
+
+    color:#b52f59;
+
+    font-weight:bold;
+
+}
+
+.recuerdo-fecha{
+
+    font-family:Arial,sans-serif;
+
+    font-size:14px;
+
+    color:#986176;
+
+    margin-top:8px;
+
+}
+
+.recuerdo h3{
+
+    font-size:23px;
+
+    color:#633047;
+
+    margin-top:12px;
+
+}
+
+.recuerdo p{
+
+    font-family:Arial,sans-serif;
+
+    color:#704052;
+
+    line-height:1.6;
+
+    margin-top:10px;
+
+}
+
+.eliminar{
+
+    border:none;
+
+    margin-top:18px;
+
+    padding:9px 15px;
+
+    border-radius:20px;
+
+    background:#f4d5df;
+
+    color:#8b2948;
+
+    cursor:pointer;
+
+}
+
+
+/* =====================================================
+   GALERÍA VACÍA
+===================================================== */
+
+.vacio{
+
+    grid-column:1/-1;
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    font-size:20px;
+
+    color:#986176;
+
+}
+
+
+/* =====================================================
+   MODAL
+===================================================== */
+
+.modal{
+
+    position:fixed;
+
+    inset:0;
+
+    background:
+    rgba(30,10,20,.9);
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    z-index:1000;
+
+    padding:20px;
+
+}
+
+.modal img{
+
+    max-width:95%;
+
+    max-height:90vh;
+
+    border-radius:18px;
+
+}
+
+.cerrar{
+
+    position:absolute;
+
+    top:15px;
+
+    right:30px;
+
+    color:white;
+
+    font-size:45px;
+
+    cursor:pointer;
+
+}
+
+
+/* =====================================================
+   FRASE FINAL
+===================================================== */
+
+.frase{
+
+    width:90%;
+
+    max-width:850px;
+
+    margin:
+    20px auto 80px;
+
+    text-align:center;
+
+    color:#873850;
+
+    font-size:24px;
+
+    line-height:1.7;
+
+    font-style:italic;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer{
+
+    text-align:center;
+
+    padding:50px 20px;
+
+    background:
+    rgba(181,45,89,.08);
+
+    color:#8b4058;
+
+}
+
+footer .nombre{
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:600px){
+
+    header{
+
+        padding-top:45px;
+
+    }
+
+    .tarjeta-fecha{
+
+        min-height:380px;
+
+    }
+
+    .crear{
+
+        padding:23px;
+
+    }
+
+    .grid-fechas{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     ENCABEZADO
+===================================================== -->
+
+<header>
+
+<div class="corazon">
+❤️
+</div>
+
+<h1>
+Valeria & Gael
+</h1>
+
+<p>
+Una página para guardar nuestra historia,
+nuestros momentos y todo lo que nos queda por vivir.
+</p>
+
+</header>
+
+
+<!-- =====================================================
+     CONTADOR
+===================================================== -->
+
+<section class="contador">
+
+<h2>
+💕 Nuestro tiempo juntos 💕
+</h2>
+
+<div id="contador">
+Nuestra historia comienza el 22 de agosto de 2026 ❤️
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     FECHAS ESPECIALES
+===================================================== -->
+
+<section class="fechas">
+
+<h2 class="titulo-seccion">
+🌷 Nuestras fechas especiales 🌷
+</h2>
+
+<p class="subtitulo">
+Fechas que quiero recordar y celebrar contigo.
+</p>
+
+
+<div class="grid-fechas">
+
+
+<!-- =====================================================
+     CADA 22
+===================================================== -->
+
+<div class="tarjeta-fecha">
+
+<div class="icono-fecha">
+🌷
+</div>
+
+<div class="numero-fecha">
+CADA DÍA 22
+</div>
+
+<h3>
+Flores de cumplemes
+</h3>
+
+<p>
+Cada día 22 significa un mes más juntos.
+No olvidar comprarle flores a Valeria
+para celebrar nuestro amor. 💗
+</p>
+
+</div>
+
+
+<!-- =====================================================
+     CADA 6 MESES
+===================================================== -->
+
+<div class="tarjeta-fecha">
+
+<div class="icono-fecha">
+💐
+</div>
+
+<div class="numero-fecha">
+CADA 6 MESES
+</div>
+
+<h3>
+Flores especiales
+</h3>
+
+<p>
+Cada medio año merece unas flores todavía
+más especiales para celebrar todo lo que
+hemos vivido juntos. 💕
+</p>
+
+</div>
+
+
+<!-- =====================================================
+     CONTADORA
+===================================================== -->
+
+<div class="tarjeta-fecha">
+
+<div class="icono-fecha">
+📚
+</div>
+
+<div class="numero-fecha">
+11 DE SEPTIEMBRE
+</div>
+
+<h3>
+Día de la Contadora
+</h3>
+
+<p>
+Un día para consentir a mi contadora favorita
+y recordarle lo especial que es para mí.
+🌷💗
+</p>
+
+</div>
+
+
+<!-- =====================================================
+     21 MARZO
+===================================================== -->
+
+<div class="tarjeta-fecha">
+
+<div class="icono-fecha">
+🌸
+</div>
+
+<div class="numero-fecha">
+21 DE MARZO
+</div>
+
+<h3>
+Flores amarillas
+</h3>
+
+<p>
+Una fecha para llenar de flores amarillas,
+detalles bonitos y mucho amor
+para Valeria. 💛
+</p>
+
+</div>
+
+
+<!-- =====================================================
+     21 SEPTIEMBRE
+===================================================== -->
+
+<div class="tarjeta-fecha">
+
+<div class="icono-fecha">
+🌻
+</div>
+
+<div class="numero-fecha">
+21 DE SEPTIEMBRE
+</div>
+
+<h3>
+Flores amarillas
+</h3>
+
+<p>
+Otro día especial para regalar flores amarillas
+y crear juntos un recuerdo que podamos
+guardar para siempre. 💛
+</p>
+
+</div>
+
+
+<!-- =====================================================
+     1 AGOSTO
+===================================================== -->
+
+<div class="tarjeta-fecha">
+
+<div class="icono-fecha">
+💐
+</div>
+
+<div class="numero-fecha">
+1 DE AGOSTO
+</div>
+
+<h3>
+Día de la Novia
+</h3>
+
+<p>
+Un día para recordarte lo especial que eres
+y celebrar la suerte que tengo de llamarte
+mi novia. ❤️
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+<!-- SEPARADOR -->
+
+<div class="separador"></div>
+
+
+<!-- =====================================================
+     AGREGAR RECUERDO
+===================================================== -->
+
+<section class="crear">
+
+<h2>
+📸 Agregar un nuevo recuerdo
+</h2>
+
+<p class="crear-intro">
+
+Aquí podremos ir guardando nuestras fotografías,
+fechas, horas y pequeños momentos especiales.
+❤️
+
+</p>
+
+
+<!-- FOTO -->
+
+<div class="subir-foto">
+
+<div class="icono">
+📷
+</div>
+
+<p>
+Selecciona una fotografía de este momento
+</p>
+
+<label class="boton">
+
+Elegir fotografía
+
+<input
+type="file"
+id="foto"
+accept="image/*"
+>
+
+</label>
+
+<img
+id="preview"
+>
+
+</div>
+
+
+<!-- TIPO -->
+
+<div class="campo">
+
+<label>
+🌷 Tipo de recuerdo
+</label>
+
+<select id="tipo">
+
+<option>
+❤️ Cumplemes
+</option>
+
+<option>
+🌹 Medio año
+</option>
+
+<option>
+💍 Aniversario
+</option>
+
+<option>
+🧮 Día de la Contadora
+</option>
+
+<option>
+🌼 Flores amarillas — 21 de marzo
+</option>
+
+<option>
+🌻 Flores amarillas — 21 de septiembre
+</option>
+
+<option>
+💐 Día de la Novia
+</option>
+
+<option>
+💕 Momento especial
+</option>
+
+</select>
+
+</div>
+
+
+<!-- TITULO -->
+
+<div class="campo">
+
+<label>
+💌 Título del recuerdo
+</label>
+
+<input
+type="text"
+id="titulo"
+placeholder="Ejemplo: Nuestro primer cumplemes ❤️"
+>
+
+</div>
+
+
+<!-- FECHA -->
+
+<div class="campo">
+
+<label>
+📅 Fecha
+</label>
+
+<input
+type="date"
+id="fecha"
+>
+
+</div>
+
+
+<!-- HORA -->
+
+<div class="campo">
+
+<label>
+🕐 Hora
+</label>
+
+<input
+type="time"
+id="hora"
+>
+
+</div>
+
+
+<!-- MENSAJE -->
+
+<div class="campo">
+
+<label>
+💭 Escribe algo sobre este recuerdo
+</label>
+
+<textarea
+id="mensaje"
+placeholder="Escribe aquí lo que quieras recordar de este momento..."
+></textarea>
+
+</div>
+
+
+<!-- GUARDAR -->
+
+<button
+class="boton"
+onclick="guardarRecuerdo()"
+>
+
+❤️ Guardar recuerdo
+
+</button>
+
+</section>
+
+
+<!-- =====================================================
+     GALERÍA
+===================================================== -->
+
+<section class="galeria">
+
+<h2>
+📖 Nuestra historia ❤️
+</h2>
+
+<p class="galeria-subtitulo">
+
+Cada fotografía será otro pedacito
+de nuestra historia.
+
+</p>
+
+<div id="galeria">
+
+</div>
+
+</section>
+
+
+<!-- =====================================================
+     FRASE
+===================================================== -->
+
+<div class="frase">
+
+"Quiero que esta página se vaya llenando
+poco a poco de fotografías,
+fechas, flores, momentos y recuerdos...
+
+hasta que algún día podamos verla juntos
+y decir:
+
+<br><br>
+
+<strong>
+Mira todo lo que hemos vivido. ❤️
+</strong>
+
+</div>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+<div class="nombre">
+❤️ Valeria & Gael ❤️
+</div>
+
+<p>
+Nuestra historia apenas comienza...
+</p>
+
+</footer>
+
+
+<!-- =====================================================
+     MODAL
+===================================================== -->
+
+<div
+class="modal"
+id="modal"
+onclick="cerrarModal()"
+>
+
+<span class="cerrar">
+×
+</span>
+
+<img id="imagenGrande">
+
+</div>
+
+
+<script>
+
+
+/* =====================================================
+   FECHA DE INICIO DEL NOVIAZGO
+===================================================== */
+
+const inicio =
+new Date("2026-08-22T00:00:00");
+
+
+/* =====================================================
+   CONTADOR
+===================================================== */
+
+function actualizarContador(){
+
+    const ahora =
+    new Date();
+
+    const contador =
+    document.getElementById(
+        "contador"
+    );
+
+
+    if(ahora < inicio){
+
+        const diferencia =
+        inicio - ahora;
+
+
+        const dias =
+        Math.floor(
+            diferencia /
+            (1000*60*60*24)
+        );
+
+
+        const horas =
+        Math.floor(
+            (diferencia /
+            (1000*60*60)) % 24
+        );
+
+
+        const minutos =
+        Math.floor(
+            (diferencia /
+            (1000*60)) % 60
+        );
+
+
+        const segundos =
+        Math.floor(
+            (diferencia /
+            1000) % 60
+        );
+
+
+        contador.innerHTML =
+        "Faltan " +
+        dias +
+        " días, " +
+        horas +
+        " horas, " +
+        minutos +
+        " minutos y " +
+        segundos +
+        " segundos para comenzar nuestra historia. ❤️";
+
+        return;
+
+    }
+
+
+    let años =
+    ahora.getFullYear()
+    -
+    inicio.getFullYear();
+
+
+    let meses =
+    ahora.getMonth()
+    -
+    inicio.getMonth();
+
+
+    let dias =
+    ahora.getDate()
+    -
+    inicio.getDate();
+
+
+    if(dias < 0){
+
+        meses--;
+
+        const ultimoDia =
+        new Date(
+            ahora.getFullYear(),
+            ahora.getMonth(),
+            0
+        ).getDate();
+
+        dias += ultimoDia;
+
+    }
+
+
+    if(meses < 0){
+
+        años--;
+
+        meses += 12;
+
+    }
+
+
+    const diferencia =
+    ahora - inicio;
+
+
+    const horas =
+    Math.floor(
+        (diferencia /
+        (1000*60*60)) % 24
+    );
+
+
+    const minutos =
+    Math.floor(
+        (diferencia /
+        (1000*60)) % 60
+    );
+
+
+    const segundos =
+    Math.floor(
+        (diferencia /
+        1000) % 60
+    );
+
+
+    contador.innerHTML =
+    años +
+    " años, " +
+    meses +
+    " meses, " +
+    dias +
+    " días, " +
+    horas +
+    " horas, " +
+    minutos +
+    " minutos y " +
+    segundos +
+    " segundos juntos. ❤️";
+
+}
+
+
+setInterval(
+    actualizarContador,
+    1000
+);
+
+actualizarContador();
+
+
+/* =====================================================
+   FOTO SELECCIONADA
+===================================================== */
+
+let fotoActual = null;
+
+
+/* =====================================================
+   PREVISUALIZACIÓN
+===================================================== */
+
+document
+.getElementById("foto")
+.addEventListener(
+    "change",
+    function(event){
+
+        const archivo =
+        event.target.files[0];
+
+        if(!archivo){
+
+            return;
+
+        }
+
+
+        const lector =
+        new FileReader();
+
+
+        lector.onload =
+        function(e){
+
+            fotoActual =
+            e.target.result;
+
+
+            const preview =
+            document.getElementById(
+                "preview"
+            );
+
+
+            preview.src =
+            fotoActual;
+
+
+            preview.style.display =
+            "block";
+
+        };
+
+
+        lector.readAsDataURL(
+            archivo
+        );
+
+    }
+);
+
+
+/* =====================================================
+   GUARDAR RECUERDO
+===================================================== */
+
+function guardarRecuerdo(){
+
+    const titulo =
+    document
+    .getElementById("titulo")
+    .value
+    .trim();
+
+
+    const fecha =
+    document
+    .getElementById("fecha")
+    .value;
+
+
+    const hora =
+    document
+    .getElementById("hora")
+    .value;
+
+
+    const mensaje =
+    document
+    .getElementById("mensaje")
+    .value
+    .trim();
+
+
+    const tipo =
+    document
+    .getElementById("tipo")
+    .value;
+
+
+    if(!fotoActual){
+
+        alert(
+            "Primero selecciona una fotografía ❤️"
+        );
+
+        return;
+
+    }
+
+
+    if(!titulo){
+
+        alert(
+            "Escribe un título para el recuerdo ❤️"
+        );
+
+        return;
+
+    }
+
+
+    if(!fecha){
+
+        alert(
+            "Selecciona la fecha del recuerdo 📅"
+        );
+
+        return;
+
+    }
+
+
+    const recuerdo = {
+
+        id:
+        Date.now(),
+
+        foto:
+        fotoActual,
+
+        tipo:
+        tipo,
+
+        titulo:
+        titulo,
+
+        fecha:
+        fecha,
+
+        hora:
+        hora,
+
+        mensaje:
+        mensaje
+
+    };
+
+
+    let recuerdos =
+    JSON.parse(
+        localStorage.getItem(
+            "recuerdosValeria"
+        )
+    )
+    || [];
+
+
+    recuerdos.push(
+        recuerdo
+    );
+
+
+    localStorage.setItem(
+
+        "recuerdosValeria",
+
+        JSON.stringify(
+            recuerdos
+        )
+
+    );
+
+
+    /* LIMPIAR */
+
+    document
+    .getElementById("titulo")
+    .value = "";
+
+
+    document
+    .getElementById("fecha")
+    .value = "";
+
+
+    document
+    .getElementById("hora")
+    .value = "";
+
+
+    document
+    .getElementById("mensaje")
+    .value = "";
+
+
+    document
+    .getElementById("foto")
+    .value = "";
+
+
+    document
+    .getElementById("preview")
+    .style.display =
+    "none";
+
+
+    fotoActual = null;
+
+
+    mostrarRecuerdos();
+
+
+    alert(
+        "❤️ Recuerdo guardado correctamente ❤️"
+    );
+
+}
+
+
+/* =====================================================
+   MOSTRAR RECUERDOS
+===================================================== */
+
+function mostrarRecuerdos(){
+
+    const galeria =
+    document.getElementById(
+        "galeria"
+    );
+
+
+    let recuerdos =
+    JSON.parse(
+        localStorage.getItem(
+            "recuerdosValeria"
+        )
+    )
+    || [];
+
+
+    recuerdos.sort(
+        function(a,b){
+
+            return new Date(
+                b.fecha
+            )
+            -
+            new Date(
+                a.fecha
+            );
+
+        }
+    );
+
+
+    if(recuerdos.length === 0){
+
+        galeria.innerHTML = `
+
+        <div class="vacio">
+
+            🌷
+
+            <br><br>
+
+            Todavía no hay recuerdos.
+
+            <br>
+
+            El primero podría ser
+            el 22 de agosto de 2026. ❤️
+
+        </div>
+
+        `;
+
+        return;
+
+    }
+
+
+    galeria.innerHTML = "";
+
+
+    recuerdos.forEach(
+        function(recuerdo){
+
+            const tarjeta =
+            document.createElement(
+                "div"
+            );
+
+
+            tarjeta.className =
+            "recuerdo";
+
+
+            const fechaBonita =
+            new Date(
+                recuerdo.fecha +
+                "T00:00:00"
+            )
+            .toLocaleDateString(
+                "es-MX",
+                {
+                    day:"numeric",
+                    month:"long",
+                    year:"numeric"
+                }
+            );
+
+
+            tarjeta.innerHTML = `
+
+                <img
+                    src="${recuerdo.foto}"
+                    onclick="abrirImagen('${recuerdo.foto}')"
+                >
+
+                <div class="recuerdo-info">
+
+                    <div class="recuerdo-tipo">
+
+                        ${recuerdo.tipo}
+
+                    </div>
+
+                    <div class="recuerdo-fecha">
+
+                        📅 ${fechaBonita}
+
+                        ${
+                            recuerdo.hora
+                            ?
+                            " · 🕐 " +
+                            recuerdo.hora
+                            :
+                            ""
+                        }
+
+                    </div>
+
+                    <h3>
+
+                        ${escapeHTML(
+                            recuerdo.titulo
+                        )}
+
+                    </h3>
+
+                    <p>
+
+                        ${escapeHTML(
+                            recuerdo.mensaje
+                        )}
+
+                    </p>
+
+                    <button
+                        class="eliminar"
+                        onclick="eliminarRecuerdo(${recuerdo.id})"
+                    >
+
+                        🗑️ Eliminar recuerdo
+
+                    </button>
+
+                </div>
+
+            `;
+
+
+            galeria.appendChild(
+                tarjeta
+            );
+
+        }
+    );
+
+}
+
+
+/* =====================================================
+   ELIMINAR
+===================================================== */
+
+function eliminarRecuerdo(id){
+
+    const confirmar =
+    confirm(
+        "¿Seguro que quieres eliminar este recuerdo? ❤️"
+    );
+
+
+    if(!confirmar){
+
+        return;
+
+    }
+
+
+    let recuerdos =
+    JSON.parse(
+        localStorage.getItem(
+            "recuerdosValeria"
+        )
+    )
+    || [];
+
+
+    recuerdos =
+    recuerdos.filter(
+        function(recuerdo){
+
+            return recuerdo.id !== id;
+
+        }
+    );
+
+
+    localStorage.setItem(
+
+        "recuerdosValeria",
+
+        JSON.stringify(
+            recuerdos
+        )
+
+    );
+
+
+    mostrarRecuerdos();
+
+}
+
+
+/* =====================================================
+   ABRIR FOTO
+===================================================== */
+
+function abrirImagen(imagen){
+
+    document
+    .getElementById(
+        "imagenGrande"
+    )
+    .src = imagen;
+
+
+    document
+    .getElementById(
+        "modal"
+    )
+    .style.display =
+    "flex";
+
+}
+
+
+/* =====================================================
+   CERRAR FOTO
+===================================================== */
+
+function cerrarModal(){
+
+    document
+    .getElementById(
+        "modal"
+    )
+    .style.display =
+    "none";
+
+}
+
+
+/* =====================================================
+   SEGURIDAD
+===================================================== */
+
+function escapeHTML(text){
+
+    if(!text){
+
+        return "";
+
+    }
+
+
+    return text
+
+    .replace(/&/g,"&amp;")
+
+    .replace(/</g,"&lt;")
+
+    .replace(/>/g,"&gt;")
+
+    .replace(/"/g,"&quot;")
+
+    .replace(/'/g,"&#039;");
+
+}
+
+
+/* =====================================================
+   CARGAR GALERÍA
+===================================================== */
+
+mostrarRecuerdos();
+
+
+</script>
+
+</body>
+
+</html>
